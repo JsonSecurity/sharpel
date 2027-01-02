@@ -1,0 +1,40 @@
+[
+
+	{"cuevana": 
+		[
+			"https://cuevana3.sc/",
+			"https://cuevana3d.pro/"
+		]
+	},
+	{"ok.ru": 
+		[
+			"https://ok.ru/video/showcase"	
+		]
+	},
+	{"pelisplus":
+		[
+			"https://ww6.pelisplushd.to",
+			"https://pelisplushd.win",
+			"https://ww6.pelisplushd.to",
+			"https://pelisplus.boats",
+			"https://pelisplus.si",
+			"https://pelisplus.biz",
+			"https://pelisplus.autos",
+			""
+		] "https://pelisplus.autos/pelicula/infierno-azul-zsrq/"
+	},
+	{"tokyovideo":
+		[
+			""
+		]
+	},
+	{"blacklist":
+		[
+			"https://pelisplushd.boo",
+			"https://pelisplushd.mobi",
+			"https://pelisplus2.skin",
+			"https://pelisplus2.forum",
+			"https://pelisplus-lat.com",
+		]
+	}
+]
